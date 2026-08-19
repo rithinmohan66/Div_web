@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Font Declaration */
+@font-face {
+  font-family: 'Shock_Surgent';
+  src: url('../font/Shock_Surgent.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --army-green: #2d5016;
+  --army-green-dark: #1e3a0e;
+  --army-gold: #d4a574;
+  --army-gold-light: #e9c496;
+  --army-brown: #8b4513;
+  --mountain-blue: #4a90a4;
+  --mountain-blue-dark: #3a7a8a;
+}
+
+.army-gradient {
+  background: linear-gradient(135deg, var(--army-green-dark) 0%, var(--army-green) 50%, var(--mountain-blue) 100%);
+}
+
+.gold-accent {
+  color: var(--army-gold);
+}
+
+.gold-gradient {
+  background: linear-gradient(to right, var(--army-gold) 0%, var(--army-gold-light) 100%);
+}
+
+.mountain-bg {
+  background: linear-gradient(to bottom, rgba(30,58,14,0.92), rgba(58,122,138,0.85)),
+              url('');
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  background-color: #eff6ff;
+}
+
+html,
+body,
+#root {
+  min-width: 0;
+  width: 100%;
+}
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+/* Custom scrollbar hiding */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

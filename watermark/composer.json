@@ -1,0 +1,13 @@
+{
+    "name": "watermark/system",
+    "description": "PHP 8.3 Watermark System",
+    "type": "project",
+    "require": {
+        "php": ">=8.3",
+        "setasign/fpdf": "^1.8",
+        "setasign/fpdi": "^2.6"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
